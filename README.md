@@ -172,3 +172,5 @@ src/main/java/hanyang/erica
 | 외부 API | Google Custom Search, Gemini, Claude, Slack Webhook |
 | 안정성 | Resilience4j (Retry, CircuitBreaker) |
 | Test | JUnit 5, MockMvc, MockWebServer |
+
+<p align="right">[![방문자 수](https://hits.sh/github.com/msk226/club-verify.svg?label=방문자&color=FF6B6B&labelColor=555555&style=flat-square)](https://hits.sh/github.com/msk226/club-verify/)</p>
